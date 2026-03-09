@@ -1,0 +1,30 @@
+{"qid": "cpu-01", "question": "HighCPUUsage 告警的触发条件是什么？阈值和持续时间分别是多少？", "gold": [{"source": "uploads/cpu_high_usage.md", "chunkIndex": 1}], "doc_hint": "uploads/cpu_high_usage.md"}
+{"qid": "cpu-02", "question": "CPU 使用率持续 5 分钟超过 80% 时，优先会导致哪些典型影响？", "gold": [{"source": "uploads/cpu_high_usage.md", "chunkIndex": 2}], "doc_hint": "uploads/cpu_high_usage.md"}
+{"qid": "cpu-03", "question": "CPU 高告警排查时，为什么要先获取当前时间？后续日志查询时间范围如何确定？", "gold": [{"source": "uploads/cpu_high_usage.md", "chunkIndex": 4}], "doc_hint": "uploads/cpu_high_usage.md"}
+{"qid": "cpu-04", "question": "排查 CPU 高告警时，system-metrics 的日志主题和查询条件应该怎么写？给一个示例查询。", "gold": [{"source": "uploads/cpu_high_usage.md", "chunkIndex": 5}], "doc_hint": "uploads/cpu_high_usage.md"}
+{"qid": "cpu-05", "question": "如何从日志中分析 CPU 消耗的进程信息？重点要关注哪些字段（例如 PID/启动时间等）？", "gold": [{"source": "uploads/cpu_high_usage.md", "chunkIndex": 6}], "doc_hint": "uploads/cpu_high_usage.md"}
+{"qid": "cpu-06", "question": "CPU 高的常见原因里，“死循环或无限递归”通常有什么特征？应急处理建议是什么？", "gold": [{"source": "uploads/cpu_high_usage.md", "chunkIndex": 9}], "doc_hint": "uploads/cpu_high_usage.md"}
+{"qid": "disk-01", "question": "HighDiskUsage 告警在“警告/严重”两种级别下的阈值分别是多少？", "gold": [{"source": "uploads/disk_high_usage.md", "chunkIndex": 1}], "doc_hint": "uploads/disk_high_usage.md"}
+{"qid": "disk-02", "question": "磁盘使用率过高时，system-metrics 的典型查询条件是什么？（disk_usage / filesystem full）", "gold": [{"source": "uploads/disk_high_usage.md", "chunkIndex": 5}], "doc_hint": "uploads/disk_high_usage.md"}
+{"qid": "disk-03", "question": "如果应用日志出现 “No space left on device”，排查链路应该怎么走？", "gold": [{"source": "uploads/disk_high_usage.md", "chunkIndex": 6}], "doc_hint": "uploads/disk_high_usage.md"}
+{"qid": "disk-04", "question": "“日志文件过大”导致磁盘满时，有哪些特征？给出至少 2 条立即清理命令示例。", "gold": [{"source": "uploads/disk_high_usage.md", "chunkIndex": 9}, {"source": "uploads/disk_high_usage.md", "chunkIndex": 16}], "doc_hint": "uploads/disk_high_usage.md"}
+{"qid": "disk-05", "question": "“临时文件堆积”导致磁盘满时，如何定位并删除 7 天前的大临时文件？命令是什么？", "gold": [{"source": "uploads/disk_high_usage.md", "chunkIndex": 10}], "doc_hint": "uploads/disk_high_usage.md"}
+{"qid": "disk-06", "question": "Docker 镜像/容器占用磁盘过多时，如何清理未使用的镜像、容器、volume？给出命令。", "gold": [{"source": "uploads/disk_high_usage.md", "chunkIndex": 14}], "doc_hint": "uploads/disk_high_usage.md"}
+{"qid": "mem-01", "question": "HighMemoryUsage 告警的触发条件是什么？阈值和持续时间分别是多少？", "gold": [{"source": "uploads/memory_high_usage.md", "chunkIndex": 1}], "doc_hint": "uploads/memory_high_usage.md"}
+{"qid": "mem-02", "question": "内存使用率持续超过 85% 可能导致哪些后果？请列举至少 3 项。", "gold": [{"source": "uploads/memory_high_usage.md", "chunkIndex": 2}], "doc_hint": "uploads/memory_high_usage.md"}
+{"qid": "mem-03", "question": "排查内存告警时，system-metrics 的查询条件应该怎么写（memory_usage / OOM）？", "gold": [{"source": "uploads/memory_high_usage.md", "chunkIndex": 5}], "doc_hint": "uploads/memory_high_usage.md"}
+{"qid": "mem-04", "question": "如何在应用日志里定位 OOM 或 GC overhead 相关问题？建议的查询关键词有哪些？", "gold": [{"source": "uploads/memory_high_usage.md", "chunkIndex": 6}], "doc_hint": "uploads/memory_high_usage.md"}
+{"qid": "mem-05", "question": "判断“内存泄漏”有哪些典型特征？为什么 Full GC 后内存仍无法释放？", "gold": [{"source": "uploads/memory_high_usage.md", "chunkIndex": 9}], "doc_hint": "uploads/memory_high_usage.md"}
+{"qid": "mem-06", "question": "如果怀疑内存泄漏，为什么建议在重启前 dump 堆转储？用什么命令生成 heap.hprof？", "gold": [{"source": "uploads/memory_high_usage.md", "chunkIndex": 22}], "doc_hint": "uploads/memory_high_usage.md"}
+{"qid": "svc-01", "question": "ServiceUnavailable 告警一般在什么情况下触发？（健康检查失败/错误率阈值）", "gold": [{"source": "uploads/service_unavailable.md", "chunkIndex": 1}], "doc_hint": "uploads/service_unavailable.md"}
+{"qid": "svc-02", "question": "服务不可用排查时，应用日志查询的时间范围建议是多少？查询条件包含哪些 level/status？", "gold": [{"source": "uploads/service_unavailable.md", "chunkIndex": 5}], "doc_hint": "uploads/service_unavailable.md"}
+{"qid": "svc-03", "question": "服务不可用时，为什么要查 system-events？常见要关注哪些事件（restart/crash/oom_kill）？", "gold": [{"source": "uploads/service_unavailable.md", "chunkIndex": 6}], "doc_hint": "uploads/service_unavailable.md"}
+{"qid": "svc-04", "question": "如果怀疑数据库连接失败导致服务不可用，日志里一般会出现哪些典型错误特征？应对步骤是什么？", "gold": [{"source": "uploads/service_unavailable.md", "chunkIndex": 10}], "doc_hint": "uploads/service_unavailable.md"}
+{"qid": "svc-05", "question": "依赖服务（Redis/MQ/下游服务）故障导致级联时，Runbook 推荐的快速降级措施有哪些？", "gold": [{"source": "uploads/service_unavailable.md", "chunkIndex": 11}], "doc_hint": "uploads/service_unavailable.md"}
+{"qid": "svc-06", "question": "服务不可用的紧急处理流程里：1分钟/5分钟/15分钟/30分钟各自应该做什么？", "gold": [{"source": "uploads/service_unavailable.md", "chunkIndex": 16}, {"source": "uploads/service_unavailable.md", "chunkIndex": 17}, {"source": "uploads/service_unavailable.md", "chunkIndex": 18}, {"source": "uploads/service_unavailable.md", "chunkIndex": 19}], "doc_hint": "uploads/service_unavailable.md"}
+{"qid": "slow-01", "question": "SlowResponse 告警的触发条件是什么？用的是哪个分位数指标（P99）和阈值是多少？", "gold": [{"source": "uploads/slow_response.md", "chunkIndex": 1}], "doc_hint": "uploads/slow_response.md"}
+{"qid": "slow-02", "question": "响应时间过长排查时，application-logs 的查询条件如何写？给一个示例。", "gold": [{"source": "uploads/slow_response.md", "chunkIndex": 5}], "doc_hint": "uploads/slow_response.md"}
+{"qid": "slow-03", "question": "为什么要查询 database-slow-query 日志？常用的筛选条件是什么（query_time 阈值）？", "gold": [{"source": "uploads/slow_response.md", "chunkIndex": 6}], "doc_hint": "uploads/slow_response.md"}
+{"qid": "slow-04", "question": "当怀疑是“外部 API 调用超时”导致慢响应时，Runbook 建议的处理策略有哪些（超时/熔断/降级）？", "gold": [{"source": "uploads/slow_response.md", "chunkIndex": 10}], "doc_hint": "uploads/slow_response.md"}
+{"qid": "slow-05", "question": "缓存失效或缓存穿透导致慢响应时，有哪些典型特征？有哪些应对方案（预热/缓存空值/布隆过滤器）？", "gold": [{"source": "uploads/slow_response.md", "chunkIndex": 12}], "doc_hint": "uploads/slow_response.md"}
+{"qid": "slow-06", "question": "性能优化检查清单里，哪些项最常用于排查慢响应？请至少列举 5 条。", "gold": [{"source": "uploads/slow_response.md", "chunkIndex": 21}], "doc_hint": "uploads/slow_response.md"}
